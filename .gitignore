@@ -1,2 +1,4 @@
-teste-usina/server/node_modules
-teste-usina/server/.env
+server/node_modules
+server/.env
+node_modules
+.env
